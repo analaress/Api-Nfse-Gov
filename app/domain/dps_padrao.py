@@ -1,0 +1,62 @@
+from app.schemas.dps import (
+    DPSRequestSchema,
+    EnderecoSchema,
+    EndNacSchema,
+    PrestadorSchema,
+    RegTribSchema,
+    ServicoSchema,
+    TomadorSchema,
+    TribSchema,
+)
+
+
+def montar_dps_padrao() -> DPSRequestSchema:
+    return DPSRequestSchema(
+        tp_amb=2,
+        dh_emi="2026-02-11T10:00:00-03:00",
+        ver_aplic="EmissorWeb_1.4.0.27",
+        serie=1,
+        n_dps=1,
+        d_compet="2026-02-01",
+        tp_emit=1,
+        c_loc_emi="4106902",
+        prest=PrestadorSchema(
+            cnpj="cnpjDaEmpresa",
+            fone="telefoneDaEmpresa",
+            email="emailDaEmpresa@example.com",
+            reg_trib=RegTribSchema(
+                op_simp_nac=1,
+                reg_esp_trib=0,
+            ),
+        ),
+        toma=TomadorSchema(
+            cnpj="cnpjDoTomador",
+            x_nome="nomeDoTomador",
+            end=EnderecoSchema(
+                end_nac=EndNacSchema(
+                    c_mun="4108304",
+                    cep="cepDoTomador",
+                ),
+                x_lgr="logradouroDoTomador",
+                nro="numeroDoTomador",
+                x_bairro="bairroDoTomador",
+            ),
+            fone="telefoneDoTomador",
+            email="emailDoTomador@example.com",
+        ),
+        serv=ServicoSchema(
+            c_loc_prestacao="4108304",
+            c_trib_nac="990101",
+            x_desc_serv=(
+                "descricaoDoServico"
+            ),
+        ),
+        v_serv=9018.00,
+        trib=TribSchema(
+            trib_issqn=4,
+            tp_ret_issqn=1,
+            p_tot_trib_fed=11.33,
+            p_tot_trib_est=0.00,
+            p_tot_trib_mun=0.00,
+        ),
+    )
