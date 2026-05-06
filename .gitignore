@@ -15,9 +15,3 @@ env/
 *.pem
 *.key
 *.crt
-
-output/
-logs/
-
-.agents/
-.codex/

@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pedRegEvento xmlns="http://www.sped.fazenda.gov.br/nfse" versao="1.01"><infPedReg Id="PRE41069022204916444000122000000000000126025370116761101101"><tpAmb>2</tpAmb><verAplic>EmissorWeb_1.4.0.27</verAplic><dhEvento>2026-02-19T10:00:00-03:00</dhEvento><CNPJAutor>04916444000122</CNPJAutor><chNFSe>41069022204916444000122000000000000126025370116761</chNFSe><e101101><xDesc>Cancelamento de NFS-e</xDesc><cMotivo>1</cMotivo><xMotivo>Erro na emissao da NFS-e</xMotivo></e101101></infPedReg></pedRegEvento>
